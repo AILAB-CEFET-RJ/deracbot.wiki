@@ -1,6 +1,6 @@
 ## Tarefas Semana 20/03-24/03
 
-- Protótipo do bot telegram Hello World (LUIZ FELIPI CAIADO JUNIONELLO)
+- Protótipo do bot telegram Hello World (LUIZ FELIPI CAIADO JUNIONELLO) - Criado utilizando a biblioteca **pyTelegramBotAPI**.
 ![image](https://user-images.githubusercontent.com/62191800/226500201-9c3cce35-ff08-478a-b5c4-e5bbe51a0d54.png)
 
 - Mockup da tela de Bot( RODRIGO MEIRA LIMA DE CAMPOS)
