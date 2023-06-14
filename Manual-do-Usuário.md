@@ -1,27 +1,51 @@
-# Primeiramente, o usuário deve se certificar de ter uma matrícula  na instituição CEFET-RJ. 
+Manual do Usuário - Projeto DeracBot
 
-***
+Bem-vindo ao Manual do Usuário do DeracBot! Este manual fornecerá as informações necessárias para utilizar o chatbot e cadastrar requisições de isenção de disciplinas no CEFET-RJ (Campus Maracanã). Siga as instruções abaixo para aproveitar ao máximo o DeracBot:
 
-1. Dito isto, o usuário iniciará uma conversa com o _**DeracBot**_.
+1. Acessando o chatbot:
+   O DeracBot está integrado à plataforma do Facebook Messenger. Para acessá-lo, siga os passos abaixo:
+   a) Faça login na sua conta do Facebook.
+   b) Procure por "DeracBot" na barra de pesquisa do Facebook Messenger.
+   c) Selecione o chatbot "DeracBot" na lista de resultados.
+   d) Inicie uma conversa com o chatbot para começar a interagir.
 
-2. Ao iniciar a conversa com o DeracBot, o bot irá perguntar o Usuário o que o mesmo deseja fazer. Caso o sistema esteja fora o ar, o _**DeracBot**_ vai informar ao usuário com uma mensagem padrão.
+2. Iniciando uma conversa:
+   Ao iniciar a conversa com o DeracBot, o chatbot fará uma saudação e perguntará o que você deseja fazer. Em caso de indisponibilidade do sistema, o DeracBot informará com uma mensagem padrão.
 
-3. O usuário  terá 2 opções: **"Escolher fazer uma nova isenção"** ou **"Escolher fazer uma consulta"**. 
+3. Opções disponíveis:
+   O DeracBot oferece duas opções principais para interação. Você pode escolher entre:
+   a) "Fazer uma nova isenção": Use essa opção para iniciar uma nova requisição de isenção de disciplinas.
+   b) "Consultar uma requisição": Use essa opção para verificar o status de uma requisição existente.
 
-* > Caso o usuário escolha a opção "Escolher fazer uma consulta", o usuário irá informar sua matrícula e o **_DeracBot_** irá realizar uma busca para ver se existem requisições no nome do aluno matriculado. Caso não exista, o DeracBot responde informando que não há requisições cadastradas. Caso exista, o DeracBot responde com dados da última requisição de isenção.
+4. Consultando uma requisição:
+   Se você escolher a opção "Consultar uma requisição", o DeracBot solicitará que você informe sua matrícula. Em seguida, o chatbot realizará uma busca para verificar se existem requisições associadas a essa matrícula.
+   - Se não houver requisições cadastradas, o DeracBot responderá informando que não foram encontradas requisições.
+   - Se houver requisições cadastradas, o DeracBot fornecerá os dados da última requisição de isenção encontrada.
 
-* > Caso o usuário escolha a opção "Escolher fazer uma nova isenção", o DeracBot irá verificar se já existe uma requisição nessa matrícula. Caso já exista, O DeracBot responde que não é possível requisitar outra isenção com uma já aberta. Caso o contrário abrirá uma requisição para a matrícula do usuário.  
+5. Criando uma nova requisição:
+   Se você escolher a opção "Fazer uma nova isenção", o DeracBot verificará se já existe uma requisição aberta para a matrícula informada.
+   - Se já houver uma requisição em aberto, o DeracBot responderá informando que não é possível abrir outra requisição enquanto houver uma em andamento.
+   - Se não houver requisição em aberto, o DeracBot abrirá uma nova requisição para a sua matrícula.
 
-4. Com a requisição aberta, o DeracBot irá perguntar em qual curso você deseja pedir a isenção. 
-* > Caso você não saiba informar o curso, o DeracBot responde com uma lista de cursos e requisita o usuário inserir um. e depois o Deract bot irá responder com uma lista de disciplinas do curso
-Caso você informe o curso, O DeracBot responde  com uma lista de disciplinas do curso.
+6. Selecionando o curso e disciplinas:
+   Com a requisição aberta, o DeracBot solicitará que você escolha o curso para o qual deseja solicitar a isenção. Se você não souber o curso, o DeracBot fornecerá uma lista de cursos disponíveis e solicitará que você escolha um.
+   - Se você informar o curso, o DeracBot responderá com uma lista de disciplinas associadas a esse curso.
+   - Se você não souber informar o curso, o DeracBot responderá com uma lista de cursos disponíveis para que você escolha um.
 
-5. O DeracBot irá requisitar que você escolha pelo menos uma disciplina dessa lista. 
-* > Caso contrário, O DeracBot responde requisitando pelo menos uma disciplina. Com ao menos uma disciplina selecionada, o DeracBot irá validar as disciplinas inseridas e responder requisitando confirmação do usuário.
+7. Selecionando as disciplinas e confirmando:
+   O DeracBot solicitará que você selecione pelo menos uma disciplina da lista fornecida. Se você não selecionar nenh
 
-6. Com a confirmação positiva do usuário, o DeracBot irá responder requisitando o upload da  estrutura curricular do usuário.
+uma disciplina, o DeracBot responderá requisitando que você escolha pelo menos uma.
+   - Com pelo menos uma disciplina selecionada, o DeracBot validará as disciplinas escolhidas e responderá requisitando sua confirmação.
+   - Com a confirmação positiva do usuário, o DeracBot solicitará o upload da estrutura curricular relacionada à isenção de disciplinas.
 
-7. Com a inserção e envio da estrutura curricular, o DeracBot responde com mensagem de envio com sucesso.
+8. Enviando a estrutura curricular:
+   O DeracBot fornecerá instruções para você inserir e enviar a estrutura curricular. Siga as orientações fornecidas para realizar o upload com sucesso.
 
+9. Confirmação e finalização:
+   Após o envio da estrutura curricular, o DeracBot responderá com uma mensagem de confirmação e informará que a requisição foi enviada com sucesso.
 
+10. Finalizando a conversa:
+   Ao concluir a interação com o DeracBot, você pode encerrar a conversa ou realizar outras consultas ou requisições, conforme sua necessidade.
 
+Aproveite o uso do DeracBot para facilitar o cadastro de requisições de isenção de disciplinas no CEFET-RJ (Campus Maracanã) de forma prática e eficiente. Em caso de dúvidas ou problemas, sinta-se à vontade para entrar em contato com a equipe de suporte.
