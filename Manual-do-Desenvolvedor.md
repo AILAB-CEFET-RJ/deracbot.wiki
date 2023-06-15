@@ -10,6 +10,8 @@ Manual do Desenvolvedor - Projeto DeracBot
 
    c) Emuladores do Firebase: Os emuladores do Firebase são usados durante o processo de desenvolvimento e homologação do chatbot. Os emuladores permitem simular e testar as funcionalidades do Firebase localmente antes de implantá-las em produção. Você pode encontrar mais informações sobre os emuladores do Firebase em: https://firebase.google.com/docs/functions/get-started?hl=pt-br
 
+
+
    d) Google Cloud Functions: O Google Cloud Functions é um serviço de computação em nuvem que permite a execução de código sem a necessidade de provisionar ou gerenciar servidores. No Projeto DeracBot, o Google Cloud Functions é utilizado para implantar e executar a lógica do chatbot no ambiente de produção.
 
    e) Google Firestore Emulator: O Google Firestore Emulator é uma ferramenta que permite simular o ambiente do Firestore localmente. Ele é utilizado durante o desenvolvimento e teste do chatbot para interagir com o banco de dados Firestore sem precisar acessar a infraestrutura em nuvem.
@@ -72,6 +74,8 @@ Utilize o token gerado para "alimentar" o campo "Messenger from Facebook" na pá
 
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/8a0c7264-d482-42be-ac51-27711c73f0db)
 Depois testar a integração.
+
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/a7a86767-2bdb-4146-9c70-396ef7b11fec)
 
 
 
