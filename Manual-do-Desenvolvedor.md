@@ -20,6 +20,8 @@ Manual do Desenvolvedor - Projeto DeracBot
 
    g) Infraestrutura do Facebook: O chatbot desenvolvido no Projeto DeracBot é integrado com a infraestrutura do Facebook para fornecer suporte aos usuários por meio do Messenger. Isso permite que os alunos interajam com o chatbot por meio da plataforma do Facebook.
 
+H) Google Cloud - Google Cloud Console Logs
+
 3. Fluxo de integração dos componentes:
    O fluxo de integração dos componentes no Projeto DeracBot é o seguinte:
 
