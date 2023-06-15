@@ -49,7 +49,7 @@ Manual do Desenvolvedor - Projeto DeracBot
 4. Considerações finais:
    O manual do desenvolvedor fornece uma visão geral dos componentes e recursos utilizados no Projeto DeracBot, bem como o fluxo de integração entre eles. Certifique-se de seguir as instruções e documentações fornecidas por cada componente para uma integração correta e eficiente. Lembre-se de ajustar as versões e configurações de acordo com as necessidades específicas do projeto.
 
-Anotações:
+Anotações Facebook:
 Criar conta do Google
 "Assinar" plano Spark pra usar os módulos citados do google
 Criar conta no Facebook
@@ -57,6 +57,9 @@ Criar conta no developers.facebook.com
 Criar APP no FB: developers.facebook.com/apps/
 (outro)
 Em developers.facebook.com/apps/<app_name/add clicar em (Messeger)
+Passo Opcional: Cadastrar no app do Facebook uma conta do facebook para quem for testar o app. Ou usar a mesma conta do ADMIN.
+Em https://developers.facebook.com/apps/<app_name>/messenger/settings/, adicionar uma página
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/6805c8cf-fb9f-46ce-a257-83752e44cb74)
 
 
 
