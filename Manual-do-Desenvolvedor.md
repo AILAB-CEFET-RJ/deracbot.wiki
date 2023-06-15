@@ -49,6 +49,13 @@ Manual do Desenvolvedor - Projeto DeracBot
 4. Considerações finais:
    O manual do desenvolvedor fornece uma visão geral dos componentes e recursos utilizados no Projeto DeracBot, bem como o fluxo de integração entre eles. Certifique-se de seguir as instruções e documentações fornecidas por cada componente para uma integração correta e eficiente. Lembre-se de ajustar as versões e configurações de acordo com as necessidades específicas do projeto.
 
+Anotações:
+Criar conta do Google
+"Assinar" plano Spark pra usar os módulos citados do google
+Criar conta no Facebook
+Criar conta no developers.facebook.com
+Criar APP no FB: developers.facebook.com/apps/
+(outro)
 
 
 
