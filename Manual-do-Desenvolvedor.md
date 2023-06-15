@@ -56,7 +56,7 @@ Criar conta no Facebook
 Criar conta no developers.facebook.com
 Criar APP no FB: developers.facebook.com/apps/
 (outro)
-
+Em developers.facebook.com/apps/<app_name/add clicar em (Messeger)
 
 
 
