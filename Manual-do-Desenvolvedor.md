@@ -60,6 +60,12 @@ Em developers.facebook.com/apps/<app_name/add clicar em (Messeger)
 Passo Opcional: Cadastrar no app do Facebook uma conta do facebook para quem for testar o app. Ou usar a mesma conta do ADMIN.
 Em https://developers.facebook.com/apps/<app_name>/messenger/settings/, adicionar uma página
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/6805c8cf-fb9f-46ce-a257-83752e44cb74)
+Criar página para o APP do FB (Meta)
+Após criar página, voltar no link
+Garantir que o APP tenha permissão na página
+Na primeira vez que for vincular uma página ao APP, é necessário enviar a integração para avaliação de login:
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/4eda545f-0e33-4476-8fa7-d8fd3ded2ed5)
+
 
 
 
