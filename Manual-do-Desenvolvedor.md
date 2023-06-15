@@ -65,6 +65,12 @@ Após criar página, voltar no link
 Garantir que o APP tenha permissão na página
 Na primeira vez que for vincular uma página ao APP, é necessário enviar a integração para avaliação de login:
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/4eda545f-0e33-4476-8fa7-d8fd3ded2ed5)
+Certifique-se de marcar o toggle. Sucesso:
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/55cc25c1-1b34-4f28-87d7-a2c407f33abe)
+Depois disso, clique em "gerar token".
+Utilize o token gerado para "alimentar" o campo "Messenger from Facebook" na página do DialogFlow (https://dialogflow.cloud.google.com/#/agent/<your_agent>/integrations) 
+
+
 
 
 
