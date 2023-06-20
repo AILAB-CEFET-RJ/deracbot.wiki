@@ -1,9 +1,10 @@
 Manual do Desenvolvedor - Projeto DeracBot
 
 1. Visão geral:
-   O Projeto DeracBot é um chatbot desenvolvido para atender os alunos da instituição CEFET-RJ (Campus Maracanã) e auxiliar no cadastro de requisições de isenção de disciplinas. O chatbot é integrado com diferentes componentes e recursos, incluindo Node.js, Google Cloud Functions, Google Firestore, Google DialogFlow ES e a infraestrutura do Facebook.
+   O Projeto DeracBot é um chatbot desenvolvido para atender os alunos da instituição CEFET-RJ (Campus Maracanã) e auxiliar no cadastro de requisições de isenção de disciplinas. O chatbot é integrado com diferentes componentes e recursos, incluindo Node.js, Google Cloud Functions, Google Firestore database, Google DialogFlow ES e a infraestrutura do Facebook.
 
 2. Componentes e recursos utilizados:
+
    a) Node.js: O projeto utiliza a versão 18.16.0 do Node.js como ambiente de execução para o desenvolvimento do chatbot. O Node.js é uma plataforma baseada em JavaScript que permite a construção de aplicativos de rede escaláveis e de alta performance.
 
    b) NPM: O NPM (Node Package Manager) na versão 9.7.1 é utilizado para gerenciar as dependências e pacotes do projeto DeracBot. Ele permite a instalação e gerenciamento de bibliotecas e módulos necessários para o desenvolvimento do chatbot.
