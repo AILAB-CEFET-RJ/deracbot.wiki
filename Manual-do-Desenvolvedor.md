@@ -64,6 +64,10 @@ Manual do Desenvolvedor - Projeto DeracBot
      - Seu Projeto está criado. Clique em continuar.
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/80d8ac45-8f16-4da2-851a-c3ffcb49d8be)
 
+     - Em seguida, acesse este [link](https://dialogflow.cloud.google.com/#/login)
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/331092a8-1b56-4c1d-95af-6347cd077154)
+
+
 
 
 
