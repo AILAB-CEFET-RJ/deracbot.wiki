@@ -60,7 +60,8 @@ Manual do Desenvolvedor - Projeto DeracBot
 
      - Ativar o Google Analytics é opcional.
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/28d440ac-2a86-4c68-9ffe-4031d98c6946)
-
+     
+     - Seu Projeto está criado. Clique em continuar.
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/80d8ac45-8f16-4da2-851a-c3ffcb49d8be)
 
 
