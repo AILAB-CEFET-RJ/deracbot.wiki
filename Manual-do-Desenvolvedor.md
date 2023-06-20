@@ -82,7 +82,7 @@ Manual do Desenvolvedor - Projeto DeracBot
     - Nessa tela, selecione o arquivo DeracBot_1.0.zip dentro da pasta Assets  no repositório.
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/b3ae6fa8-b3dd-41fb-9088-3474cba2a61f)
 
-    - Digite RESTORE no espaço em branco.
+    - Digite RESTORE no espaço em branco e clique em RESTORE.
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/157b0b46-9edd-4d78-a422-69308020da56)
 
 
