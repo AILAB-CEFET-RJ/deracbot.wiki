@@ -39,8 +39,8 @@ Manual do Desenvolvedor - Projeto DeracBot
       - Utilize os emuladores para simular as funcionalidades do Firebase localmente durante o desenvolvimento e homologação do chatbot.
 
    c) Implementação do chatbot:
-      - Utilize o Google DialogFlow ES para criar e configurar o agente de conversação do chatbot.
-      - Implemente a lógica de processamento das mensagens do usuário e respostas adequadas no chatbot usando o Node.js e o DialogFlow ES.
+      - Utilize o [Google DialogFlow ES](https://dialogflow.cloud.google.com/#/agent/deracbot-9da9f/intents) para criar e configurar o agente de conversação do chatbot.
+      - Implemente a lógica de fullfilment das mensagens do usuário e respostas adequadas no chatbot usando o Node.js e o DialogFlow ES. 
       - Integre o chatbot com o Firebase para armazenar e recuperar dados relacionados às requisições de isenção de disciplinas.
 
    d) Implantação do chatbot no Google Cloud Functions:
