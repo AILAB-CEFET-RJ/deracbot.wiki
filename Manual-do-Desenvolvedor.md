@@ -70,6 +70,10 @@ Manual do Desenvolvedor - Projeto DeracBot
      - Logue com a mesma conta que utilizada anteriormente e aceite os termos de contrato.
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/cc8332f5-156a-4412-b496-ad420abf502e)
 
+    - Clique em Create Agent , modifique o idioma para PT-BR e fuso-horário GMT-3 e selecione o mesmo projeto criado no Firebase. Por fim, clique em create.
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/38de6b93-f427-4d91-ba49-b705a572da9f)
+
+
 
 
 
