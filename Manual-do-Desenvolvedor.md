@@ -7,7 +7,7 @@ Manual do Desenvolvedor - Projeto DeracBot
 
    a) [Node.js](https://nodejs.org/en): O projeto utiliza a versão 18.16.0 do Node.js como ambiente de execução do chatbot. O Node.js é uma plataforma baseada em JavaScript que permite a construção de aplicativos de rede escaláveis e de rápida implementação.
 
-   b) NPM: O NPM (Node Package Manager) na versão 9.7.1 é utilizado para gerenciar as dependências e pacotes do projeto DeracBot. Ele permite a instalação e gerenciamento de bibliotecas e módulos necessários para a execução do chatbot.
+   b) [NPM](https://www.npmjs.com): O NPM (Node Package Manager) na versão 9.7.1 é utilizado para gerenciar as dependências e pacotes do projeto DeracBot. Ele permite a instalação e gerenciamento de bibliotecas e módulos necessários para a execução do chatbot.
 
    c) [Firebase Local Emulator Suite](https://firebase.google.com/docs/emulator-suite?hl=pt-br): O Conjunto de Emuladores Locais do Firebase é um aglomerado de instrumentos sofisticados voltado para desenvolvedores que desejam construir e experimentar aplicativos de forma local utilizando recursos como Cloud Firestore, Cloud Functions (Beta), etc. Este conjunto dispõe de uma interface de usuário aprimorada, facilitando o lançamento de sua produção e a rápida elaboração de protótipos. 
 
