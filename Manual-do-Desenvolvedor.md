@@ -72,7 +72,6 @@ Manual do Desenvolvedor - Projeto DeracBot
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/473544aa-ef9e-4bc8-b29d-de0ac0f9a23b)
 
      - Em seguida, acesse este [link](https://dialogflow.cloud.google.com/#/login)
-
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/331092a8-1b56-4c1d-95af-6347cd077154)
 
      - Logue com a mesma conta que utilizada anteriormente e aceite os termos de contrato.
