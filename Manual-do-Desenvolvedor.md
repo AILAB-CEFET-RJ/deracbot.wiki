@@ -49,6 +49,7 @@ Manual do Desenvolvedor - Projeto DeracBot
       - [Vídeo Tutorial](https://www.youtube.com/watch?v=PgR4YenQNGk)
 
 4. Deploy
+      - 
 
 5. Considerações finais:
    O manual do desenvolvedor fornece uma visão geral dos componentes e recursos utilizados no Projeto DeracBot, bem como o fluxo de integração entre eles. Certifique-se de seguir as instruções e documentações fornecidas por cada componente para uma integração correta e eficiente. Lembre-se de ajustar as versões e configurações de acordo com as necessidades específicas do projeto.
