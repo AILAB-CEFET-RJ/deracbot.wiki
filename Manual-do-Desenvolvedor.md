@@ -20,7 +20,7 @@ Manual do Desenvolvedor - Projeto DeracBot
 
    g) API de chat do Facebook: O chatbot desenvolvido no Projeto DeracBot é integrado com a API do Facebook para fornecer suporte aos usuários por meio do Messenger. Isso permite que os alunos interajam com o chatbot por meio da plataforma do Facebook.
 
-  h) Google Cloud - Google Cloud Console Logs: Também conhecido como Google Cloud Logging, é uma ferramenta poderosa da plataforma Google Cloud que permite que os desenvolvedores registrem, armazenem, busquem e analisem os registros de eventos e de diagnóstico de seus aplicativos e serviços na nuvem. Essa funcionalidade ajuda os desenvolvedores a entender o comportamento, monitorar a saúde e investigar possíveis problemas nos aplicativos e serviços, fornecendo uma visão detalhada e em tempo real da sua infraestrutura na nuvem.
+  h) [Google Cloud -  Console Logs](https://console.cloud.google.com/logs/): É uma interface que permite visualizar os logs dos outros componentes do google. Especialmente útil para depurar erros de conexão e saída do console do Google Cloud Functions. 
 
 3. Fluxo de integração dos componentes:
    O fluxo de integração dos componentes no Projeto DeracBot é o seguinte:
