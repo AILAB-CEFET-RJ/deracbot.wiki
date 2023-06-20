@@ -43,6 +43,8 @@ Bem-vindo ao Manual do Usuário do DeracBot! Este manual fornecerá as informaç
    Com a requisição aberta, o DeracBot solicitará que você escolha o curso para o qual deseja solicitar a isenção. Se você não souber o curso, o DeracBot fornecerá uma lista de cursos disponíveis e solicitará que você escolha um.
    - Se você informar o curso, o DeracBot responderá com uma lista de disciplinas associadas a esse curso.
    - Se você não souber informar o curso, o DeracBot responderá com uma lista de cursos disponíveis para que você escolha um.
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/3a7f34ac-141b-4f49-889c-9e0764c46dab)
+
 
 7. Selecionando as disciplinas e confirmando:
    O DeracBot solicitará que você selecione pelo menos uma disciplina da lista fornecida. Se você não selecionar nenh
