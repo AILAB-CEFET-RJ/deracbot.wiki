@@ -62,6 +62,7 @@ Bem-vindo ao Manual do Usuário do DeracBot! Este manual fornecerá as informaç
 
 9. Confirmação e finalização:
    Após o envio da estrutura curricular, o DeracBot responderá com uma mensagem de confirmação e informará que a requisição foi enviada com sucesso.
+
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/eb20dd5c-e464-4d37-990b-099dc2fc1af3)
 
 10. Finalizando a conversa:
