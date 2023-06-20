@@ -55,6 +55,16 @@ Manual do Desenvolvedor - Projeto DeracBot
       - Clique em criar projeto.
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/0e66b546-0f50-4db7-9e9e-58c75ac3cbb8)
 
+      -  Preenchar os dados e crie o projeto.
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/a10a7be6-e024-43a3-b642-fb31cd735372)
+
+     - Ativar o Google Analytics é opcional.
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/28d440ac-2a86-4c68-9ffe-4031d98c6946)
+
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/80d8ac45-8f16-4da2-851a-c3ffcb49d8be)
+
+
+
 
 
 5. Considerações finais:
