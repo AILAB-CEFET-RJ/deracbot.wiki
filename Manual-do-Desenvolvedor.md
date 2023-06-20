@@ -68,14 +68,9 @@ Manual do Desenvolvedor - Projeto DeracBot
 
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/40950182-3df5-49a8-a2a3-3c97ebec6633)
 
-     - Selecionar opção iniciar em modo de testes. Selecione o local mais próximo da sua região e ative o banco de dados.
-
+     - Selecionar opção iniciar em modo de testes. Selecione o local mais próximo da sua região e ative o banco de dados.<br/>
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/473544aa-ef9e-4bc8-b29d-de0ac0f9a23b)
 
-     
-
-
-     
      - Em seguida, acesse este [link](https://dialogflow.cloud.google.com/#/login)
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/331092a8-1b56-4c1d-95af-6347cd077154)
 
