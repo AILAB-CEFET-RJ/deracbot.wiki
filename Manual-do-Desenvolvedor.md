@@ -52,7 +52,7 @@ Manual do Desenvolvedor - Projeto DeracBot
       - Logando na sua conta Google, acesso o site do [Firebase](https://console.firebase.google.com/)
       - Clique em começar.
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/be06963e-63cd-4af2-b02f-36df6f090678)
-
+      - Clique em criar projeto.
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/0e66b546-0f50-4db7-9e9e-58c75ac3cbb8)
 
 
