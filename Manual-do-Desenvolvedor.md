@@ -5,7 +5,7 @@ Manual do Desenvolvedor - Projeto DeracBot
 
 2. Componentes e recursos utilizados:
 
-   a) Node.js: O projeto utiliza a versão 18.16.0 do Node.js como ambiente de execução do chatbot. O Node.js é uma plataforma baseada em JavaScript que permite a construção de aplicativos de rede escaláveis e de rápida implementação.
+   a) [Node.js](https://nodejs.org/en): O projeto utiliza a versão 18.16.0 do Node.js como ambiente de execução do chatbot. O Node.js é uma plataforma baseada em JavaScript que permite a construção de aplicativos de rede escaláveis e de rápida implementação.
 
    b) NPM: O NPM (Node Package Manager) na versão 9.7.1 é utilizado para gerenciar as dependências e pacotes do projeto DeracBot. Ele permite a instalação e gerenciamento de bibliotecas e módulos necessários para a execução do chatbot.
 
