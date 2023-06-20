@@ -31,6 +31,7 @@ Bem-vindo ao Manual do Usuário do DeracBot! Este manual fornecerá as informaç
    - Se não houver requisições cadastradas, o DeracBot responderá informando que não foram encontradas requisições.
    - Se houver requisições cadastradas, o DeracBot fornecerá os dados da última requisição de isenção encontrada.
 
+
 5. Criando uma nova requisição:
    Se você escolher a opção "Fazer uma nova isenção", o DeracBot verificará se já existe uma requisição aberta para a matrícula informada.
    - Se já houver uma requisição em aberto, o DeracBot responderá informando que não é possível abrir outra requisição enquanto houver uma em andamento.
