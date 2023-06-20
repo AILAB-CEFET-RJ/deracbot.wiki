@@ -45,12 +45,15 @@ Bem-vindo ao Manual do Usuário do DeracBot! Este manual fornecerá as informaç
    - Se você não souber informar o curso, o DeracBot responderá com uma lista de cursos disponíveis para que você escolha um.
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/3a7f34ac-141b-4f49-889c-9e0764c46dab)
 
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/223f13f2-5340-4f7d-a853-6388e515783a)
+
+
 
 7. Selecionando as disciplinas e confirmando:
-   O DeracBot solicitará que você selecione pelo menos uma disciplina da lista fornecida. Se você não selecionar nenh
-
-uma disciplina, o DeracBot responderá requisitando que você escolha pelo menos uma.
+   O DeracBot solicitará que você selecione pelo menos uma disciplina da lista fornecida. Se você não selecionar nenhuma disciplina, o DeracBot responderá requisitando que você escolha pelo menos uma.
    - Com pelo menos uma disciplina selecionada, o DeracBot validará as disciplinas escolhidas e responderá requisitando sua confirmação.
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/687f8c9a-1954-4c6f-a00d-a68b157b2e37)
+
    - Com a confirmação positiva do usuário, o DeracBot solicitará o upload da estrutura curricular relacionada à isenção de disciplinas.
 
 8. Enviando a estrutura curricular:
@@ -58,6 +61,7 @@ uma disciplina, o DeracBot responderá requisitando que você escolha pelo menos
 
 9. Confirmação e finalização:
    Após o envio da estrutura curricular, o DeracBot responderá com uma mensagem de confirmação e informará que a requisição foi enviada com sucesso.
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/eb20dd5c-e464-4d37-990b-099dc2fc1af3)
 
 10. Finalizando a conversa:
    Ao concluir a interação com o DeracBot, você pode encerrar a conversa ou realizar outras consultas ou requisições, conforme sua necessidade.
