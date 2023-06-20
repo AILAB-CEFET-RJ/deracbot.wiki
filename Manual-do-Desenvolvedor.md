@@ -73,6 +73,22 @@ Manual do Desenvolvedor - Projeto DeracBot
     - Clique em Create Agent , modifique o idioma para PT-BR e fuso-horário GMT-3 e selecione o mesmo projeto criado no Firebase. Por fim, clique em create.
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/38de6b93-f427-4d91-ba49-b705a572da9f)
 
+    - No menu da engrenagem ao lado do nome do agente, selecionar a aba  Export and Import.
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/8b3ee623-16d4-4bcd-a752-a7c2cf2a7c14)
+
+    - Clique em Restore from Zip.
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/6b8e2b18-2564-47e3-991a-5a71dcad10a0)
+
+    - Nessa tela, selecione o arquivo DeracBot_1.0.zip dentro da pasta Assets  no repositório.
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/b3ae6fa8-b3dd-41fb-9088-3474cba2a61f)
+
+    - Digite RESTORE no espaço em branco.
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/157b0b46-9edd-4d78-a422-69308020da56)
+
+
+ 
+
+
 
 
 
