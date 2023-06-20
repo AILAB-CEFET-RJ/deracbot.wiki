@@ -39,17 +39,14 @@ Manual do Desenvolvedor - Projeto DeracBot
       - Utilize os emuladores para simular as funcionalidades do Firebase localmente durante o desenvolvimento e homologação do chatbot.
 
    c) Implementação do chatbot:
-      - Utilize o [Google DialogFlow ES](https://dialogflow.cloud.google.com/#/agent/deracbot-9da9f/intents) para criar e configurar o agente de conversação do chatbot.
-      - Implemente a lógica de fullfilment das mensagens do usuário e respostas adequadas no chatbot usando o Node.js e o DialogFlow ES. 
-      - Integre o chatbot com o Firebase para armazenar e recuperar dados relacionados às requisições de isenção de disciplinas.
+      - Utilize o [Google DialogFlow ES](https://dialogflow.cloud.google.com/#/agent/deracbot-9da9f/intents) para criar e configurar o agente de conversação do chatbot usando os [intents](https://cloud.google.com/dialogflow/es/docs/intents-overview?hl=pt-br).
+      - Implemente a lógica de [fullfilment](https://cloud.google.com/dialogflow/es/docs/fulfillment-overview?hl=pt-br) das mensagens do usuário e respostas adequadas na função exposta no Google Cloud Functions usando o Node.js. 
+      - Integre o Google Cloud Functions com o Google Cloud Firebase para armazenar e recuperar dados relacionados às requisições de isenção de disciplinas.
 
-   d) Implantação do chatbot no Google Cloud Functions:
-      - Faça o deploy do código do chatbot no Google Cloud Functions para torná-lo acessível em produção.
-      - Configure as permissões necessárias para garantir que o chatbot possa interagir com o Firebase e outros serviços do Google Cloud Platform, se necessário.
-
-   e) Integração com a infraestrutura do Facebook:
-      - Configure o chatbot para se integrar com a infraestrutura do Facebook, utilizando o Messenger como canal de comunicação com os usuários.
+   d) Integração com a API de chat do Facebook:
+      - Configure o chatbot para se integrar com a API de chat do  Facebook, utilizando o Messenger como canal de comunicação com os usuários.
       - Siga as instruções fornecidas pela documentação do Facebook para configurar e implantar o chatbot na plataforma.
+      - [Vídeo Tutorial](https://www.youtube.com/watch?v=PgR4YenQNGk)
 
 4. Considerações finais:
    O manual do desenvolvedor fornece uma visão geral dos componentes e recursos utilizados no Projeto DeracBot, bem como o fluxo de integração entre eles. Certifique-se de seguir as instruções e documentações fornecidas por cada componente para uma integração correta e eficiente. Lembre-se de ajustar as versões e configurações de acordo com as necessidades específicas do projeto.
