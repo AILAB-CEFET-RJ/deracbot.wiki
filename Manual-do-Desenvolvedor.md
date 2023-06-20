@@ -20,7 +20,7 @@ Manual do Desenvolvedor - Projeto DeracBot
 
    g) API de chat do Facebook: O chatbot desenvolvido no Projeto DeracBot é integrado com a API do Facebook para fornecer suporte aos usuários por meio do Messenger. Isso permite que os alunos interajam com o chatbot por meio da plataforma do Facebook.
 
-  h) [Google Cloud -  Console Logs](https://console.cloud.google.com/logs/): É uma interface que permite visualizar os logs dos outros componentes do google. Especialmente útil para depurar erros de conexão e saída do console do Google Cloud Functions. 
+   h) [Google Cloud -  Console Logs](https://console.cloud.google.com/logs/): É uma interface que permite visualizar os logs dos outros componentes do google. Especialmente útil para depurar erros de conexão e saída do console do Google Cloud Functions. 
 
 3. Fluxo de integração dos componentes:
    O fluxo de integração dos componentes no Projeto DeracBot é o seguinte:
@@ -29,12 +29,13 @@ Manual do Desenvolvedor - Projeto DeracBot
       - Instale o Node.js na versão 18.16.0.
       - Configure o ambiente de desenvolvimento Node.js.
       - Instale o NPM na versão 9.7.1.
-      - Crie um novo diretório para o projeto DeracBot e inicialize um novo projeto Node.js.
+      - Fazer o download do repositório  do  projeto DeracBot.
+      - Instalar as dependências do projeto com NPM.
 
-   b) Configuração
 
- dos emuladores do Firebase:
-      - Siga as instruções do guia fornecido no link https://firebase.google.com/docs/functions/get-started?hl=pt-br para instalar e configurar os emuladores do Firebase.
+
+   b) Configuração do Firebase Local Emulator Suite:
+      - A configuração já está presente no repositório.
       - Utilize os emuladores para simular as funcionalidades do Firebase localmente durante o desenvolvimento e homologação do chatbot.
 
    c) Implementação do chatbot:
