@@ -53,6 +53,7 @@ Bem-vindo ao Manual do Usuário do DeracBot! Este manual fornecerá as informaç
 7. Selecionando as disciplinas e confirmando:
    O DeracBot solicitará que você selecione pelo menos uma disciplina da lista fornecida. Se você não selecionar nenhuma disciplina, o DeracBot responderá requisitando que você escolha pelo menos uma.
    - Com pelo menos uma disciplina selecionada, o DeracBot validará as disciplinas escolhidas e responderá requisitando sua confirmação.
+
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/687f8c9a-1954-4c6f-a00d-a68b157b2e37)
 
    - Com a confirmação positiva do usuário, o DeracBot solicitará o upload da estrutura curricular relacionada à isenção de disciplinas.
