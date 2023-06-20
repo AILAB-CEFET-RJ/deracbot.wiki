@@ -65,9 +65,11 @@ Manual do Desenvolvedor - Projeto DeracBot
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/80d8ac45-8f16-4da2-851a-c3ffcb49d8be)
 
      - Selecione criação e depois Firestore Database. E depois em criar banco de dados.
+
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/40950182-3df5-49a8-a2a3-3c97ebec6633)
 
      - Selecionar opção iniciar em modo de testes. Selecione o local mais próximo da sua região e ative o banco de dados.
+
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/473544aa-ef9e-4bc8-b29d-de0ac0f9a23b)
 
      
