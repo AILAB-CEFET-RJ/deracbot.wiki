@@ -1,27 +1,26 @@
 Manual do Desenvolvedor - Projeto DeracBot
 
 1. Visão geral:
-   O Projeto DeracBot é um chatbot desenvolvido para atender os alunos da instituição CEFET-RJ (Campus Maracanã) e auxiliar no cadastro de requisições de isenção de disciplinas. O chatbot é integrado com diferentes componentes e recursos, incluindo Node.js, Google Cloud Functions, Google Firestore database, Google DialogFlow ES e a infraestrutura do Facebook.
+   O Projeto DeracBot é um chatbot desenvolvido para atender os alunos da instituição CEFET-RJ (Campus Maracanã) e auxiliar no cadastro de requisições de isenção de disciplinas. O chatbot é integrado com diferentes componentes e recursos, incluindo Node.js, Google Cloud Functions, Google Cloud Firestore, Google DialogFlow ES e a infraestrutura do Facebook.
 
 2. Componentes e recursos utilizados:
 
-   a) Node.js: O projeto utiliza a versão 18.16.0 do Node.js como ambiente de execução para o desenvolvimento do chatbot. O Node.js é uma plataforma baseada em JavaScript que permite a construção de aplicativos de rede escaláveis e de alta performance.
+   a) Node.js: O projeto utiliza a versão 18.16.0 do Node.js como ambiente de execução do chatbot. O Node.js é uma plataforma baseada em JavaScript que permite a construção de aplicativos de rede escaláveis e de rápida implementação.
 
-   b) NPM: O NPM (Node Package Manager) na versão 9.7.1 é utilizado para gerenciar as dependências e pacotes do projeto DeracBot. Ele permite a instalação e gerenciamento de bibliotecas e módulos necessários para o desenvolvimento do chatbot.
+   b) NPM: O NPM (Node Package Manager) na versão 9.7.1 é utilizado para gerenciar as dependências e pacotes do projeto DeracBot. Ele permite a instalação e gerenciamento de bibliotecas e módulos necessários para a execução do chatbot.
 
-   c) Emuladores do Firebase: Os emuladores do Firebase são usados durante o processo de desenvolvimento e homologação do chatbot. Os emuladores permitem simular e testar as funcionalidades do Firebase localmente antes de implantá-las em produção. Você pode encontrar mais informações sobre os emuladores do Firebase em: https://firebase.google.com/docs/functions/get-started?hl=pt-br
+   c) [Firebase Local Emulator Suite](https://firebase.google.com/docs/emulator-suite?hl=pt-br): O Conjunto de Emuladores Locais do Firebase é um aglomerado de instrumentos sofisticados voltado para desenvolvedores que desejam construir e experimentar aplicativos de forma local utilizando recursos como Cloud Firestore, Cloud Functions (Beta), etc. Este conjunto dispõe de uma interface de usuário aprimorada, facilitando o lançamento de sua produção e a rápida elaboração de protótipos. 
+
+   d) Google Cloud Functions:  é um serviço de computação em nuvem que permite a execução de código sem a necessidade de provisionar ou gerenciar servidores. No Projeto DeracBot, o Google Cloud Functions é utilizado para implantar e executar a lógica do chatbot no ambiente de produção.
+
+   e)  Google Cloud Firestore:  é um serviço de banco de dados NoSQL orientado a documentos, altamente flexível e escalável, fornecido pela Google como parte de sua plataforma Google Cloud. Ele é projetado para armazenar, sincronizar e consultar dados para aplicativos web, móveis e de servidor em escala global. A sua estrutura de dados baseada em documentos, juntamente com a escalabilidade automática e as robustas regras de segurança integradas, o tornam uma opção atraente para o desenvolvimento de aplicativos modernos.
 
 
+   f) Google DialogFlow ES:  é uma plataforma de desenvolvimento de chatbots e agentes de reconhecimento de linguagem natural baseada em aprendizado de máquina. Ele é utilizado no Projeto DeracBot para processar as intenções e entidades das mensagens dos usuários e fornecer respostas adequadas. O DialogFlow ES é integrado com o chatbot para criar uma experiência de conversa interativa e inteligente.
 
-   d) Google Cloud Functions: O Google Cloud Functions é um serviço de computação em nuvem que permite a execução de código sem a necessidade de provisionar ou gerenciar servidores. No Projeto DeracBot, o Google Cloud Functions é utilizado para implantar e executar a lógica do chatbot no ambiente de produção.
+   g) API de chat do Facebook: O chatbot desenvolvido no Projeto DeracBot é integrado com a API do Facebook para fornecer suporte aos usuários por meio do Messenger. Isso permite que os alunos interajam com o chatbot por meio da plataforma do Facebook.
 
-   e) Google Firestore Emulator: O Google Firestore Emulator é uma ferramenta que permite simular o ambiente do Firestore localmente. Ele é utilizado durante o desenvolvimento e teste do chatbot para interagir com o banco de dados Firestore sem precisar acessar a infraestrutura em nuvem.
-
-   f) Google DialogFlow ES: O Google DialogFlow ES (Enterprise Edition) é uma plataforma de desenvolvimento de chatbots e agentes de conversação baseada em aprendizado de máquina. Ele é utilizado no Projeto DeracBot para processar as intenções e entidades das mensagens dos usuários e fornecer respostas adequadas. O DialogFlow ES é integrado com o chatbot para criar uma experiência de conversa interativa e inteligente.
-
-   g) Infraestrutura do Facebook: O chatbot desenvolvido no Projeto DeracBot é integrado com a infraestrutura do Facebook para fornecer suporte aos usuários por meio do Messenger. Isso permite que os alunos interajam com o chatbot por meio da plataforma do Facebook.
-
-H) Google Cloud - Google Cloud Console Logs
+  h) Google Cloud - Google Cloud Console Logs: Também conhecido como Google Cloud Logging, é uma ferramenta poderosa da plataforma Google Cloud que permite que os desenvolvedores registrem, armazenem, busquem e analisem os registros de eventos e de diagnóstico de seus aplicativos e serviços na nuvem. Essa funcionalidade ajuda os desenvolvedores a entender o comportamento, monitorar a saúde e investigar possíveis problemas nos aplicativos e serviços, fornecendo uma visão detalhada e em tempo real da sua infraestrutura na nuvem.
 
 3. Fluxo de integração dos componentes:
    O fluxo de integração dos componentes no Projeto DeracBot é o seguinte:
