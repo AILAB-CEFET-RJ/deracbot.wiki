@@ -85,6 +85,16 @@ Manual do Desenvolvedor - Projeto DeracBot
     - Digite RESTORE no espaço em branco e clique em RESTORE.
 ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/157b0b46-9edd-4d78-a422-69308020da56)
 
+    - Agora vamos configurar o Backend. Baixe o repositório em sua máquina.
+
+    - Execute o passo a passo da instalação descrito no Readme.
+
+    - 
+    
+
+
+
+
 
  
 
