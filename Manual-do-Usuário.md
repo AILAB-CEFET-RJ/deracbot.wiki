@@ -9,7 +9,8 @@ Bem-vindo ao Manual do Usuário do DeracBot! Este manual fornecerá as informaç
    c) Selecione o chatbot "DeracBot" na lista de resultados.
    d) Inicie uma conversa com o chatbot para começar a interagir.
 
-![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/88f06486-7ed9-4b1f-b237-e2f7d2c1d49a)
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/eefd1396-2fba-4467-8a81-dd14d89d0bac)
+
 
 
 
@@ -23,7 +24,8 @@ Bem-vindo ao Manual do Usuário do DeracBot! Este manual fornecerá as informaç
    a) "Fazer uma nova isenção": Use essa opção para iniciar uma nova requisição de isenção de disciplinas.
    b) "Consultar uma requisição": Use essa opção para verificar o status de uma requisição existente.
 
-![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/dedde808-3a99-4830-bec9-26249502387b)
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/e1630170-2bde-46e6-bf1f-a9b0c619f6d9)
+
 
 
 4. Consultando uma requisição:
