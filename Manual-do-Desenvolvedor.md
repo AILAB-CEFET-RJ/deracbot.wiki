@@ -80,9 +80,7 @@ O fluxo de integração dos componentes no Projeto DeracBot é o seguinte:
    - Digite RESTORE no espaço em branco e clique em RESTORE.
    ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/157b0b46-9edd-4d78-a422-69308020da56)
    - Agora vamos configurar o Backend. Baixe o repositório em sua máquina.
-   - Execute o passo a passo da instalação descrito
-
- no Readme.
+   - Execute o passo a passo da instalação descrito no Readme.
 
 ## 5. Considerações finais:
 O manual do desenvolvedor fornece uma visão geral dos componentes e recursos utilizados no Projeto DeracBot, bem como o fluxo de integração entre eles. Certifique-se de seguir as instruções e documentações fornecidas por cada componente para uma integração correta e eficiente. Lembre-se de ajustar as versões e configurações de acordo com as necessidades específicas do projeto.
