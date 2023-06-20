@@ -9,13 +9,22 @@ Bem-vindo ao Manual do Usuário do DeracBot! Este manual fornecerá as informaç
    c) Selecione o chatbot "DeracBot" na lista de resultados.
    d) Inicie uma conversa com o chatbot para começar a interagir.
 
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/88f06486-7ed9-4b1f-b237-e2f7d2c1d49a)
+
+
+
 2. Iniciando uma conversa:
    Ao iniciar a conversa com o DeracBot, o chatbot fará uma saudação e perguntará o que você deseja fazer. Em caso de indisponibilidade do sistema, o DeracBot informará com uma mensagem padrão.
+
+
 
 3. Opções disponíveis:
    O DeracBot oferece duas opções principais para interação. Você pode escolher entre:
    a) "Fazer uma nova isenção": Use essa opção para iniciar uma nova requisição de isenção de disciplinas.
    b) "Consultar uma requisição": Use essa opção para verificar o status de uma requisição existente.
+
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/dedde808-3a99-4830-bec9-26249502387b)
+
 
 4. Consultando uma requisição:
    Se você escolher a opção "Consultar uma requisição", o DeracBot solicitará que você informe sua matrícula. Em seguida, o chatbot realizará uma busca para verificar se existem requisições associadas a essa matrícula.
