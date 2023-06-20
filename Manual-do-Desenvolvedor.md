@@ -49,7 +49,12 @@ Manual do Desenvolvedor - Projeto DeracBot
       - [Vídeo Tutorial](https://www.youtube.com/watch?v=PgR4YenQNGk)
 
 4. Deploy
-      
+      - Logando na sua conta Google, acesso o site do [Firebase](https://console.firebase.google.com/)
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/be06963e-63cd-4af2-b02f-36df6f090678)
+
+![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/0e66b546-0f50-4db7-9e9e-58c75ac3cbb8)
+
+
 
 5. Considerações finais:
    O manual do desenvolvedor fornece uma visão geral dos componentes e recursos utilizados no Projeto DeracBot, bem como o fluxo de integração entre eles. Certifique-se de seguir as instruções e documentações fornecidas por cada componente para uma integração correta e eficiente. Lembre-se de ajustar as versões e configurações de acordo com as necessidades específicas do projeto.
