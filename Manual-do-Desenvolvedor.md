@@ -91,25 +91,27 @@ O fluxo de integração dos componentes no Projeto DeracBot é o seguinte:
 
 
 
- * Criar conta no Facebook
- * Criar conta no developers.facebook.com
- *  Criar APP no FB: developers.facebook.com/apps/ (outro)
- *  Em developers.facebook.com/apps/<app_name/add, clicar em (Messenger)
- *  Passo Opcional: Cadastrar no app do Facebook uma conta do Facebook para quem for testar o app. Ou usar a mesma conta do ADMIN.
- *  Em https://developers.facebook.com/apps/<app_name>/messenger/settings/, adicionar uma página
- *   ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/6805c8cf-fb9f-46ce-a257-83752e44cb74)
- *  Criar página para o APP do FB (Meta)
- * Após criar página, voltar no link e linkar a página no app.
- *  Garantir que o APP tenha permissão na página
- *  Na primeira vez que for vincular uma página ao APP, é necessário enviar a integração para avaliação de login:
- *     ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/4eda545f-0e33-4476-8fa7-d8fd3ded2ed5)
- *  Certifique-se de marcar o toggle. Sucesso:
- *    ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/55cc25c1-1b34-4f28-87d7-a2c407f33abe)
- *  Depois disso, clique em "gerar token".
- *  Utilize o token gerado para "alimentar" o campo "Messenger from Facebook" na página do DialogFlow (https://dialogflow.cloud.google.com/#/agent/<your_agent>/integrations)
- *   ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/8a0c7264-d482-42be-ac51-27711c73f0db)
- *  16. Depois, teste a integração.
- *      ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/a7a86767-2bdb-4146-9c70-396ef7b11fec)
+1. Criar conta no Facebook
+2. Criar conta no developers.facebook.com
+3. Criar APP no FB: developers.facebook.com/apps/ (outro)
+4. Em developers.facebook.com/apps/<app_name>/add, clicar em (Messenger)
+5. Passo Opcional: Cadastrar no app do Facebook uma conta do Facebook para quem for testar o app. Ou usar a mesma conta do ADMIN.
+6. Em https://developers.facebook.com/apps/<app_name>/messenger/settings/, adicionar uma página
+   ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/6805c8cf-fb9f-46ce-a257-83752e44cb74)
+7. Criar página para o APP do FB (Meta)
+8. Após criar página, voltar no link e linkar a página no app.
+9. Garantir que o APP tenha permissão na página
+10. Na primeira vez que for vincular uma página ao APP, é necessário enviar a integração para avaliação de login:
+    ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/4eda545f-0e33-4476-8fa7-d8fd3ded2ed5)
+11. Certifique-se de marcar o toggle. Sucesso:
+    ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/55cc25c1-1b34-4f28-87d7-a2c407f33abe)
+12. Depois disso, clique em "gerar token".
+13. Utilize o token gerado para "alimentar" o campo "Messenger from Facebook" na página do DialogFlow (https://dialogflow.cloud.google.com/#/agent/<your_agent>/integrations)
+    ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/8a0c7264-d482-42be-ac51-27711c73f0db)
+14. Depois teste a integração.
+    ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/a7a86767-2bdb-4146-9c70-396ef7b11fec)
+
+ 
 
 
 
