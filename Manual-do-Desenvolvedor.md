@@ -83,6 +83,9 @@ O fluxo de integração dos componentes no Projeto DeracBot é o seguinte:
    - Execute o passo a passo da instalação descrito no Readme. 
    - Quando estiver nessa tela, significa que os emuladores estão rodando com sucesso em seu ambiente de desenvolvimento:
    ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/e7ef4cc2-beda-485b-9cc9-b5756ba46db8)
+   - De volta no painel do DialogFlow, Garantir que a URL aponte para a função (path + servidor) exposto pelo Google Cloud Function Emulator. Após isso, clicar em SAVE. 
+   ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/9ab22614-3a8d-4c4d-9614-8057c8bf1a48)
+
 
 
 ## 5. Considerações finais:
