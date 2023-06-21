@@ -113,10 +113,11 @@ O fluxo de integração dos componentes no Projeto DeracBot é o seguinte:
 
  
 
-## 5. ![image](assets/DiagramaFluxo.drawio.svg)
+## 5. Diagrama de Fluxo do Projeto
+    ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/DiagramaFluxo.drawio.svg)
 
 
-## 5. Considerações finais:
+## 6. Considerações finais:
 O manual do desenvolvedor fornece uma visão geral dos componentes e recursos utilizados no Projeto DeracBot, bem como o fluxo de integração entre eles. Certifique-se de seguir as instruções e documentações fornecidas por cada componente para uma integração correta e eficiente. Lembre-se de ajustar as versões e configurações de acordo com as necessidades específicas do projeto.
 
 
