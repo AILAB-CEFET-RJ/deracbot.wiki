@@ -114,7 +114,7 @@ O fluxo de integração dos componentes no Projeto DeracBot é o seguinte:
  
 
 ## 5. Diagrama de Fluxo do Projeto
-    ![image](https://raw.githubusercontent.com/MLRG-CEFET-RJ/deracbot/cb347c4848703b217648eef7f80a70d8b2917d2e/assets/DiagramaFluxo.drawio.svg)
+    ![image](![](https://raw.githubusercontent.com/MLRG-CEFET-RJ/deracbot/cb347c4848703b217648eef7f80a70d8b2917d2e/assets/DiagramaFluxo.drawio.svg))
 
 
 ## 6. Considerações finais:
