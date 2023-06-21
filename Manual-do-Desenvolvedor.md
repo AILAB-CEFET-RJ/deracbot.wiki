@@ -80,7 +80,7 @@ O fluxo de integração dos componentes no Projeto DeracBot é o seguinte:
    - Digite RESTORE no espaço em branco e clique em RESTORE.
    ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/157b0b46-9edd-4d78-a422-69308020da56)
    - Agora vamos configurar o Backend. Baixe o repositório em sua máquina.
-   - Execute o passo a passo da instalação descrito no Readme. Lembre-se de ter o JAVA na versão 11.0 ou Superior.
+   - Execute o passo a passo da instalação descrito no Readme. 
    - Quando estiver nessa tela, significa que os emuladores estão rodando com sucesso em seu ambiente de desenvolvimento:
    ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/e7ef4cc2-beda-485b-9cc9-b5756ba46db8)
 
