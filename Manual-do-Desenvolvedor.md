@@ -85,6 +85,9 @@ O fluxo de integração dos componentes no Projeto DeracBot é o seguinte:
    ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/e7ef4cc2-beda-485b-9cc9-b5756ba46db8)
    - De volta no painel do DialogFlow, Garantir que a URL aponte para a função (path + servidor) exposto pelo Google Cloud Function Emulator. Após isso, clicar em SAVE. 
    ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/9ab22614-3a8d-4c4d-9614-8057c8bf1a48)
+   - Após esses passos serem concluídos, é possível testar o agente na caixa try it now. 
+   ![image](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/fb1773bf-ffb5-4978-a22a-cb4d697852e5)
+
 
 
 
