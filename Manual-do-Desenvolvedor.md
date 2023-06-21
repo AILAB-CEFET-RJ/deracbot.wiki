@@ -114,6 +114,8 @@ O fluxo de integração dos componentes no Projeto DeracBot é o seguinte:
  
 
 ## 5. Diagrama de Fluxo do Projeto
+      -Em verde, as ações/decisões do agente. E em azul, as ações/decisões do usuário.
+
     
 ![DiagramaFluxo drawio](https://github.com/MLRG-CEFET-RJ/deracbot/assets/48729440/b96df895-b019-4a48-b9f2-5b8c560fa5f1)
 
