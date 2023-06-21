@@ -113,7 +113,7 @@ O fluxo de integração dos componentes no Projeto DeracBot é o seguinte:
 
  
 
-
+## 5. ![image](assets/DiagramaFluxo.drawio.svg)
 
 
 ## 5. Considerações finais:
